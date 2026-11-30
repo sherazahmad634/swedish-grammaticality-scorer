@@ -1,0 +1,9 @@
+.venv/
+outputs/
+runs/
+__pycache__/
+scores.jsonl
+data/train.jsonl
+data/validation.jsonl
+.claude/
+.DS_Store
